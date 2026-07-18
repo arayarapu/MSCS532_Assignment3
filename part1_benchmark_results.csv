@@ -1,0 +1,33 @@
+Algorithm,Distribution,Size,Median Time (ms)
+Randomized Quicksort,Random,100,0.080000
+Deterministic Quicksort,Random,100,0.062917
+Randomized Quicksort,Sorted,100,0.073708
+Deterministic Quicksort,Sorted,100,0.085750
+Randomized Quicksort,Reverse sorted,100,0.073500
+Deterministic Quicksort,Reverse sorted,100,0.313292
+Randomized Quicksort,Repeated elements,100,0.027500
+Deterministic Quicksort,Repeated elements,100,0.022500
+Randomized Quicksort,Random,500,0.499292
+Deterministic Quicksort,Random,500,0.426042
+Randomized Quicksort,Sorted,500,0.471792
+Deterministic Quicksort,Sorted,500,0.929333
+Randomized Quicksort,Reverse sorted,500,0.476959
+Deterministic Quicksort,Reverse sorted,500,7.779834
+Randomized Quicksort,Repeated elements,500,0.125375
+Deterministic Quicksort,Repeated elements,500,0.107375
+Randomized Quicksort,Random,1000,1.128500
+Deterministic Quicksort,Random,1000,0.950333
+Randomized Quicksort,Sorted,1000,1.057125
+Deterministic Quicksort,Sorted,1000,2.589625
+Randomized Quicksort,Reverse sorted,1000,1.089708
+Deterministic Quicksort,Reverse sorted,1000,RecursionError
+Randomized Quicksort,Repeated elements,1000,0.233416
+Deterministic Quicksort,Repeated elements,1000,0.221875
+Randomized Quicksort,Random,2000,2.458584
+Deterministic Quicksort,Random,2000,2.273917
+Randomized Quicksort,Sorted,2000,2.410625
+Deterministic Quicksort,Sorted,2000,6.891000
+Randomized Quicksort,Reverse sorted,2000,2.399875
+Deterministic Quicksort,Reverse sorted,2000,RecursionError
+Randomized Quicksort,Repeated elements,2000,0.469459
+Deterministic Quicksort,Repeated elements,2000,0.428791
